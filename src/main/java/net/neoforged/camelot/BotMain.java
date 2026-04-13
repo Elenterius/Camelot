@@ -162,6 +162,8 @@ public class BotMain {
 
         final var configDb = Database.initialiseConfigConnection(Path.of("data/configuration.db"));
 
+        PluginLoader.initialize();
+
         new Bot(
                 b -> instance = b,
                 cliConfig.config.toPath(),
